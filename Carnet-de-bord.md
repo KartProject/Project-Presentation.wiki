@@ -6,6 +6,7 @@
 * Création de l'espace de travail GitHub
 * Rédaction d'un résumer de l'objectif du projet
 * Rédaction des objectifs personnels de chaque contributeurs
+* Visite des différents ateliers dédiés à la conception du Karting
 * Création de la page du carnet de bord pour tous les contributeurs
 * Création de la page d'accueil pour la documentation du projet (avec liens vers le carnet de bord)
 * Création de la page dédié à l'explication du fonctionnement du Karting
@@ -20,6 +21,7 @@
 * Création de l'espace de travail GitHub
 * Rédaction d'un résumer de l'objectif du projet
 * Rédaction des objectifs personnels de chaque contributeurs
+* Visite des différents ateliers dédiés à la conception du Karting
 * Création de la page du carnet de bord pour tous les contributeurs
 * Création de la page d'accueil pour la documentation du projet (avec liens vers le carnet de bord)
 * Création de la page dédié à l'explication du fonctionnement du Karting
@@ -34,6 +36,7 @@
 * Création de l'espace de travail GitHub
 * Rédaction d'un résumer de l'objectif du projet
 * Rédaction des objectifs personnels de chaque contributeurs
+* Visite des différents ateliers dédiés à la conception du Karting
 * Création de la page du carnet de bord pour tous les contributeurs
 * Création de la page d'accueil pour la documentation du projet (avec liens vers le carnet de bord)
 * Création de la page dédié à l'explication du fonctionnement du Karting
