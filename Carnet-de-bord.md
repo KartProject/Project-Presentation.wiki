@@ -1,4 +1,4 @@
-# Contributor 1
+# Contributor 1 (Jérémy Mayhew)
 ## 31/01/2017
 * Lecture du cahier des charges
 * Bilan de première lecture avec tous les contributeurs
@@ -11,10 +11,10 @@
 * Création de la page dédié à l'explication du fonctionnement du Karting
 * Création de la page pour les comptes rendus des tests de scénarios
 
-# Contributor 2
+# Contributor 2 (Maxime Pajard)
 ## 31/01/2017
 
-# Contributor 3
+# Contributor 3 (Nicolas Sarrazin)
 ## 31/01/2017
 * Lecture du cahier des charges
 * Bilan de première lecture avec tous les contributeurs
