@@ -12,6 +12,10 @@
 * Création de la page dédié à l'explication du fonctionnement du Karting
 * Création de la page pour les comptes rendus des tests de scénarios
 
+## 01/02/2017
+* Seconde mise au point sur les objectifs de tous les contributeurs
+* Mise au point sur les tâches à effectuer maintenant et sur le long terme
+
 # Contributor 2 (Maxime Pajard)
 ## 31/01/2017
 
@@ -28,6 +32,10 @@
 * Création de la page pour les comptes rendus des tests de scénarios
 * Ajout de détails concernant le moteur sur la page fonctionnement du kart
 
+## 01/02/2017
+* Seconde mise au point sur les objectifs de tous les contributeurs
+* Mise au point sur les tâches à effectuer maintenant et sur le long terme
+
 # Contributor 3 (Nicolas Sarrazin)
 ## 31/01/2017
 * Lecture du cahier des charges
@@ -41,3 +49,7 @@
 * Création de la page d'accueil pour la documentation du projet (avec liens vers le carnet de bord)
 * Création de la page dédié à l'explication du fonctionnement du Karting
 * Création de la page pour les comptes rendus des tests de scénarios
+
+## 01/02/2017
+* Seconde mise au point sur les objectifs de tous les contributeurs
+* Mise au point sur les tâches à effectuer maintenant et sur le long terme
