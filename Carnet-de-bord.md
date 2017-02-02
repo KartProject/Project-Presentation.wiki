@@ -16,6 +16,10 @@
 * Seconde mise au point sur les objectifs de tous les contributeurs
 * Mise au point sur les tâches à effectuer maintenant et sur le long terme
 
+## 02/02/2017
+* Création de la base de donnée hébergé sur le web
+* Début de création de page web pour afficher les archives
+
 # Contributor 2 (Maxime Pajard)
 ## 31/01/2017
 
@@ -53,3 +57,6 @@
 ## 01/02/2017
 * Seconde mise au point sur les objectifs de tous les contributeurs
 * Mise au point sur les tâches à effectuer maintenant et sur le long terme
+
+## 02/02/2017
+* Création de la base de donnée hébergé sur le web
