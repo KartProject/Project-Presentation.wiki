@@ -19,6 +19,7 @@
 ## 02/02/2017
 * Création de la base de donnée hébergé sur le web
 * Début de création de page web pour afficher les archives
+* Lecture brève d'un nouveau document sur le fonctionnement du Kart
 
 # Contributor 2 (Maxime Pajard)
 ## 31/01/2017
@@ -60,3 +61,4 @@
 
 ## 02/02/2017
 * Création de la base de donnée hébergé sur le web
+* Lecture brève d'un nouveau document sur le fonctionnement du Kart
