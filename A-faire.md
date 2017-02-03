@@ -8,6 +8,9 @@
 ## 02/02/2017
 * Créer une page web qui lit la base de donnée
 
+## 03/02/2017
+* Lister les ressources requises
+
 # Contributor 2
 ## Sur le long terme
 * Créer simulation de Modbus
