@@ -6,7 +6,7 @@
 * Etablir des fonctions de calcul de pertes, autonomie de batterie, calcul de puissance, etc...
 
 ## 02/02/2017
-* Créer la base de donnée
+* Créer une page web qui lit la base de donnée
 
 # Contributor 2
 ## Sur le long terme
