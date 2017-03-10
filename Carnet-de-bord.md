@@ -62,3 +62,11 @@
 ## 02/02/2017
 * Création de la base de donnée hébergé sur le web
 * Lecture brève d'un nouveau document sur le fonctionnement du Kart
+
+## SEMAINE 10
+
+    Re-prise en main mysql, requêtes, base de données
+    installatoin lib QT pour mysql
+    re-prise en main phpmyadmin
+    Création de l’application avec QT pour l’accès et l’affichage de la BDD
+    Ecran d’accueil + système de login avec une table User
